@@ -10,8 +10,8 @@ Joc del tres en ratlla en C++ per consola. Juguen dos jugadors (X i O) per torns
 El projecte té 5 fitxers:
 
 - `main.cpp`: només el `main()`, que crida `start()`.
-- `alumne1.h` + `alumne1.cpp`: el tauler (`Square` i `Board`).
-- `alumne2.h` + `alumne2.cpp`: el joc (`ask()` i `start()`).
+- `IzanMartinez.h` + `IzanMartinez.cpp`: el tauler (`Square` i `Board`).
+- `JoanSoy.h` + `JoanSoy.cpp`: el joc (`ask()` i `start()`).
 
 ## Esquema del disseny descendent
 
@@ -31,8 +31,8 @@ Dades compartides: l'objecte `Board` (array de 9 caselles `Square` i el torn) es
 
 ## Repartiment de tasques
 
-- **Izan Martínez Sancho (alumne 1):** `alumne1.h` i `alumne1.cpp`, el tauler.
-- **Joan Soy (alumne 2):** `alumne2.h` i `alumne2.cpp`, el joc.
+- **Izan Martínez Sancho (alumne 1):** `IzanMartinez.h` i `IzanMartinez.cpp`, el tauler.
+- **Joan Soy (alumne 2):** `JoanSoy.h` i `JoanSoy.cpp`, el joc.
 - `main.cpp` i les proves, entre els dos.
 
 ## Reflexió

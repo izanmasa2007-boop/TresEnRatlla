@@ -1,4 +1,4 @@
-#include "alumne1.h"
+#include "IzanMartinez.h"
 
 namespace Games {
     namespace TresEnRaya {

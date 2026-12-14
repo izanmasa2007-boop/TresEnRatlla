@@ -1,4 +1,4 @@
-#include "alumne2.h"
+#include "JoanSoy.h"
 
 using namespace Games;
 
