@@ -9,7 +9,7 @@ Joc del tres en ratlla en C++ per consola. Juguen dos jugadors (X i O) per torns
 
 El projecte té 5 fitxers:
 
-- `main.cpp`: només el `main()`, que crida `start()`.
+- `main.cpp`: el `main()`, que crida `start()` dins d'un bucle mentre es vulgui tornar a jugar.
 - `IzanMartinez.h` + `IzanMartinez.cpp`: el tauler (`Square` i `Board`).
 - `JoanSoy.h` + `JoanSoy.cpp`: el joc (`ask()` i `start()`).
 
@@ -17,7 +17,7 @@ El projecte té 5 fitxers:
 
 ```
 main()                                       NIVELL 1
-└── start()                                  NIVELL 1
+└── start()  (es repeteix mentre es vulgui)  NIVELL 1
     ├── Board()                              NIVELL 2
     ├── Board::display()                     NIVELL 2
     │   └── Square::display()                NIVELL 3

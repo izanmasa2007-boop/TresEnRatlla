@@ -1,11 +1,13 @@
 #include "IzanMartinez.h"
 
+using namespace std;
+
 namespace Games {
     namespace TresEnRaya {
 
         // ---------- Square ----------
 
-        Square::Square(const int x, const int y, const bool valid) : x(x), y(y), valid(valid) {}
+        Square::Square(const int x, const int y) : x(x), y(y) {}
 
         void Square::display() const {
             cout << this->texture;
@@ -26,7 +28,7 @@ namespace Games {
             {
                 for (int x = 0; x < 3; x++)
                 {
-                    this->squares[this->size++] = Square(x, y, true);
+                    this->squares[this->size++] = Square(x, y);
                 }
             }
         }
@@ -56,15 +58,6 @@ namespace Games {
                 }
             }
             return available;
-        }
-
-        Square& Board::getSquare(const int x, const int y) {
-            static Square target;
-            for (size_t index = 0; index < this->size; index++)
-            {
-                if (Square& square = this->squares[index]; square.x == x && square.y == y) return square;
-            }
-            return target;
         }
 
         bool Board::same(int a, int b, int c) {

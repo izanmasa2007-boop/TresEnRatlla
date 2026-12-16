@@ -5,7 +5,7 @@ namespace Games {
     namespace TresEnRaya {
 
         int ask(Board& board, const int turn);
-        void start();
+        bool start();
 
     }
 }

@@ -1,8 +1,6 @@
 #pragma once
 #include <iostream>
 
-using namespace std;
-
 namespace Games {
     namespace TresEnRaya {
 
@@ -10,13 +8,12 @@ namespace Games {
 
             const char *texture = "[   ]";
             int x = 0, y = 0;
-            unsigned int owner = -1;
-            bool valid = false, flag = false;
+            int owner = -1;
+            bool flag = false;
 
             explicit Square(
                 const int x = 0,
-                const int y = 0,
-                const bool valid = false
+                const int y = 0
             );
 
             void display() const;
@@ -33,7 +30,6 @@ namespace Games {
 
             void display() const;
             bool mark(const int x, const int y);
-            Square& getSquare(const int x, const int y);
             bool same(int a, int b, int c);
             bool win();
             bool full();

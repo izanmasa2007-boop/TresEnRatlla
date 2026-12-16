@@ -3,6 +3,9 @@
 using namespace Games;
 
 int main() {
-    TresEnRaya::start();
+    bool again = true;
+    while (again) {
+        again = TresEnRaya::start();
+    }
     return 0;
 }
